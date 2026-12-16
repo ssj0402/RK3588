@@ -1,0 +1,17 @@
+{
+  "rels": [
+    0.0,
+    0.0086,
+    0.0238
+  ],
+  "steps": 50,
+  "height": 256,
+  "width": 448,
+  "num_frames": 33,
+  "num_blocks_noised": 30,
+  "seeds": [
+    42,
+    1234
+  ],
+  "note": "per-block relative-L2 Gaussian noise approximation"
+}

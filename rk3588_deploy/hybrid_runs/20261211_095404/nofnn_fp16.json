@@ -1,0 +1,46 @@
+{
+  "tier": "nofnn_fp16",
+  "status": "OK",
+  "error": null,
+  "n_float": 91,
+  "removed": [
+    "context",
+    "x",
+    "t_mod",
+    "cos",
+    "sin",
+    "onnx::Add_386",
+    "/block/Constant_12_output_0",
+    "/block/Constant_11_output_0",
+    "/block/self_attn/attn/Sqrt_1_output_0",
+    "/block/self_attn/attn/Sqrt_2_output_0"
+  ],
+  "size_mb": 81.8,
+  "per_sample": {
+    "early": {
+      "max_abs": 1.107421875,
+      "mean_abs": 0.007922900393510705,
+      "rel_l2": 0.02220741811737735,
+      "cos": 0.9997533878891193
+    },
+    "mid": {
+      "max_abs": 0.8482818603515625,
+      "mean_abs": 0.009004625117295708,
+      "rel_l2": 0.023349044326635822,
+      "cos": 0.9997273761156424
+    },
+    "late": {
+      "max_abs": 0.7535953521728516,
+      "mean_abs": 0.009523048021812376,
+      "rel_l2": 0.023061162069608197,
+      "cos": 0.9997341094724806
+    }
+  },
+  "agg": {
+    "rel_l2_mean": 0.022872541504540458,
+    "cos_min": 0.9997273761156424,
+    "max_abs_max": 1.107421875,
+    "verdict": "WARN"
+  },
+  "sec": 52.8
+}

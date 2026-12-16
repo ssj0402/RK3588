@@ -1,0 +1,46 @@
+{
+  "tier": "all_act_fp16",
+  "status": "OK",
+  "error": null,
+  "n_float": 106,
+  "removed": [
+    "context",
+    "x",
+    "t_mod",
+    "cos",
+    "sin",
+    "onnx::Add_386",
+    "/block/Constant_12_output_0",
+    "/block/Constant_11_output_0",
+    "/block/self_attn/attn/Sqrt_1_output_0",
+    "/block/self_attn/attn/Sqrt_2_output_0"
+  ],
+  "size_mb": 111.4,
+  "per_sample": {
+    "early": {
+      "max_abs": 0.038150787353515625,
+      "mean_abs": 0.00020187824901651477,
+      "rel_l2": 0.0007027244780409146,
+      "cos": 0.9999997598474072
+    },
+    "mid": {
+      "max_abs": 0.03362274169921875,
+      "mean_abs": 0.00019561035797489995,
+      "rel_l2": 0.000649454215427168,
+      "cos": 0.99999979291854
+    },
+    "late": {
+      "max_abs": 0.029275894165039062,
+      "mean_abs": 0.00018324189083401157,
+      "rel_l2": 0.0005762492829256839,
+      "cos": 0.999999836114693
+    }
+  },
+  "agg": {
+    "rel_l2_mean": 0.0006428093254645888,
+    "cos_min": 0.9999997598474072,
+    "max_abs_max": 0.038150787353515625,
+    "verdict": "PASS"
+  },
+  "sec": 45.6
+}

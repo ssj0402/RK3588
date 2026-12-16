@@ -1,0 +1,2 @@
+tier,status,n_float16,size_mb,rel_l2_mean,cos_min,max_abs_max,verdict,sec,error
+ffn_proj_int8,OK,95,82.7,0.02303494470665504,0.9997243160974345,1.107421875,WARN,53.4,

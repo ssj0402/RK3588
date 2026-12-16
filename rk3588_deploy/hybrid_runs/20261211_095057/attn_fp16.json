@@ -1,0 +1,38 @@
+{
+  "tier": "attn_fp16",
+  "status": "OK",
+  "error": null,
+  "n_float": 57,
+  "removed": [
+    "/block/self_attn/attn/Sqrt_1_output_0",
+    "/block/self_attn/attn/Sqrt_2_output_0"
+  ],
+  "size_mb": 82.0,
+  "per_sample": {
+    "early": {
+      "max_abs": 11.661201477050781,
+      "mean_abs": 0.0759540676826321,
+      "rel_l2": 0.25819085017996013,
+      "cos": 0.9804969812200156
+    },
+    "mid": {
+      "max_abs": 8.743141174316406,
+      "mean_abs": 0.07571066027557571,
+      "rel_l2": 0.2235923667759892,
+      "cos": 0.9848084973089244
+    },
+    "late": {
+      "max_abs": 6.2408599853515625,
+      "mean_abs": 0.07448361317956032,
+      "rel_l2": 0.1713090483037695,
+      "cos": 0.9867909174565274
+    }
+  },
+  "agg": {
+    "rel_l2_mean": 0.2176974217532396,
+    "cos_min": 0.9804969812200156,
+    "max_abs_max": 11.661201477050781,
+    "verdict": "FAIL"
+  },
+  "sec": 35.1
+}

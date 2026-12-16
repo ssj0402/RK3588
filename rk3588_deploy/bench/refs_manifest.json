@@ -1,0 +1,111 @@
+{
+  "height": 256,
+  "width": 448,
+  "num_frames": 33,
+  "steps": 50,
+  "fps": 15,
+  "dtype": "bfloat16",
+  "device": "cuda",
+  "seeds": [
+    42,
+    1234
+  ],
+  "videos": [
+    {
+      "id": "p01_town",
+      "seed": 42,
+      "file": "p01_town_s42.mp4",
+      "seconds": 11.8
+    },
+    {
+      "id": "p01_town",
+      "seed": 1234,
+      "file": "p01_town_s1234.mp4",
+      "seconds": 11.4
+    },
+    {
+      "id": "p02_cat",
+      "seed": 42,
+      "file": "p02_cat_s42.mp4",
+      "seconds": 11.6
+    },
+    {
+      "id": "p02_cat",
+      "seed": 1234,
+      "file": "p02_cat_s1234.mp4",
+      "seconds": 11.9
+    },
+    {
+      "id": "p03_city",
+      "seed": 42,
+      "file": "p03_city_s42.mp4",
+      "seconds": 11.9
+    },
+    {
+      "id": "p03_city",
+      "seed": 1234,
+      "file": "p03_city_s1234.mp4",
+      "seconds": 11.9
+    },
+    {
+      "id": "p04_ocean",
+      "seed": 42,
+      "file": "p04_ocean_s42.mp4",
+      "seconds": 12.1
+    },
+    {
+      "id": "p04_ocean",
+      "seed": 1234,
+      "file": "p04_ocean_s1234.mp4",
+      "seconds": 11.9
+    },
+    {
+      "id": "p05_food",
+      "seed": 42,
+      "file": "p05_food_s42.mp4",
+      "seconds": 11.4
+    },
+    {
+      "id": "p05_food",
+      "seed": 1234,
+      "file": "p05_food_s1234.mp4",
+      "seconds": 11.5
+    },
+    {
+      "id": "p06_anime",
+      "seed": 42,
+      "file": "p06_anime_s42.mp4",
+      "seconds": 12.1
+    },
+    {
+      "id": "p06_anime",
+      "seed": 1234,
+      "file": "p06_anime_s1234.mp4",
+      "seconds": 11.6
+    },
+    {
+      "id": "p07_space",
+      "seed": 42,
+      "file": "p07_space_s42.mp4",
+      "seconds": 12.0
+    },
+    {
+      "id": "p07_space",
+      "seed": 1234,
+      "file": "p07_space_s1234.mp4",
+      "seconds": 11.5
+    },
+    {
+      "id": "p08_flower",
+      "seed": 42,
+      "file": "p08_flower_s42.mp4",
+      "seconds": 11.6
+    },
+    {
+      "id": "p08_flower",
+      "seed": 1234,
+      "file": "p08_flower_s1234.mp4",
+      "seconds": 11.7
+    }
+  ]
+}

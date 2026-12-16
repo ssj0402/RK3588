@@ -1,0 +1,5 @@
+config: seed=42 256x448 33f steps=50 block=0
+shapes: x(1, 4032, 1536) context(1, 512, 1536) t_mod(1, 6, 1536) cos(4032, 1, 64)
+[early] export_err max/mean = 6.485e-05/4.521e-07 | ORT host-CPU call 0.56s
+[mid] export_err max/mean = 4.768e-05/3.926e-07 | ORT host-CPU call 0.60s
+[late] export_err max/mean = 4.578e-05/3.106e-07 | ORT host-CPU call 0.45s

@@ -1,0 +1,38 @@
+{
+  "height": 256,
+  "width": 448,
+  "num_frames": 33,
+  "block": 0,
+  "steps": 50,
+  "capture_steps": [
+    1,
+    6,
+    12,
+    17,
+    22,
+    28,
+    33,
+    38,
+    44,
+    49
+  ],
+  "seeds": [
+    42,
+    1234
+  ],
+  "calib_prompts": [
+    "p01_town",
+    "p02_cat",
+    "p03_city",
+    "p04_ocean",
+    "p05_food"
+  ],
+  "eval_prompts": [
+    "p06_anime",
+    "p07_space",
+    "p08_flower"
+  ],
+  "n_calib": 100,
+  "n_eval": 60,
+  "note": "cos/sin are global RoPE tables; eval has torch-fp32 reference per point"
+}

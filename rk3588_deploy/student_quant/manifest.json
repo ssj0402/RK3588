@@ -1,0 +1,23 @@
+{
+  "lora": "/srv/workspace/gve/GVE/s50060342/DiffSynth-Studio-main/weights/distill/wans2d_4step_lora/generator_lora.safetensors",
+  "steps": 4,
+  "block": 0,
+  "height": 256,
+  "width": 448,
+  "num_frames": 33,
+  "n_calib": 24,
+  "n_eval": 16,
+  "calib_prompts": [
+    "p01_town",
+    "p02_cat",
+    "p03_city"
+  ],
+  "eval_prompts": [
+    "p06_anime",
+    "p08_flower"
+  ],
+  "seeds": [
+    42,
+    1234
+  ]
+}

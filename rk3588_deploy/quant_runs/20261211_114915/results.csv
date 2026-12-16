@@ -1,0 +1,2 @@
+config,status,size_mb,rel_l2_mean,cos_min,max_abs_max,verdict,sec,error
+00_onnx_fp32,OK,,1.2437928664470363e-06,0.9999999999988677,6.4849853515625e-05,PASS,2.7,

@@ -1,0 +1,16 @@
+{
+  "name": "14_w8a8_channel_gdq",
+  "config": {
+    "name": "14_w8a8_channel_gdq",
+    "kind": "ptq",
+    "dtype": "w8a8",
+    "method": "channel",
+    "algo": "gdq"
+  },
+  "status": "FAIL",
+  "error": "ValueError: Traceback (most recent call last):\n  File \"rknn/api/rknn_log.py\", line 344, in rknn.api.rknn_log.error_catch_decorator.error_catch_wrapper\n  File \"rknn/api/rknn_base.py\", line 1059, in rknn.api.rknn_base.RKNNBase.config\n  File \"rknn/api/rknn_log.py\", line 95, in rknn.api.rknn_log.RKNNLog.e\nValueError: The quantized_algorithm = 'gdq' only support in ['w4a16', 'w8a16']!\n",
+  "size_mb": null,
+  "per_sample": {},
+  "agg": null,
+  "sec": 0.0
+}

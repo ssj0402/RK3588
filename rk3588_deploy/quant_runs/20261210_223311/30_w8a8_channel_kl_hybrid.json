@@ -1,0 +1,18 @@
+{
+  "name": "30_w8a8_channel_kl_hybrid",
+  "config": {
+    "name": "30_w8a8_channel_kl_hybrid",
+    "kind": "ptq",
+    "dtype": "w8a8",
+    "method": "channel",
+    "algo": "kl_divergence",
+    "hybrid": 1,
+    "cos_thresh": 0.98
+  },
+  "status": "FAIL",
+  "error": "ValueError: Traceback (most recent call last):\n  File \"rknn/api/rknn_log.py\", line 344, in rknn.api.rknn_log.error_catch_decorator.error_catch_wrapper\n  File \"rknn/api/rknn_base.py\", line 2153, in rknn.api.rknn_base.RKNNBase.build\n  File \"rknn/api/hybrid_proposal.py\", line 407, in rknn.api.hybrid_proposal.HybridProposal.proposal\n  File \"rknn/api/rknn_log.py\", line 95, in rknn.api.rknn_log.RKNNLog.e\nValueError: This model does not support expand batch, Therefore, the 'proposal' function cannot be used!!\n",
+  "size_mb": null,
+  "per_sample": {},
+  "agg": null,
+  "sec": 53.4
+}
